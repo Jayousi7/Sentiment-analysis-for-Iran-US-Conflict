@@ -1,0 +1,60 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ===========================
+# Virtual Environments
+# ===========================
+.venv/
+
+# ===========================
+# IDE / Editor
+# ===========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ===========================
+# Model Weights & Checkpoints
+# ===========================
+*.pt
+*.pth
+*.onnx
+*.bin
+*_results/
+results/
+best_model/
+local_models/
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Jupyter Notebooks
+# ===========================
+.ipynb_checkpoints/
+
+# ===========================
+# Logs & Misc
+# ===========================
+*.log
+*.out
+wandb/
+runs/
